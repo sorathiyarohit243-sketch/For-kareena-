@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Kareena Ben ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #fff8f5;
+    color: #4a2630;
+    overflow-x: hidden;
+}
+
+/* Falling flowers */
+.flower {
+    position: fixed;
+    top: -40px;
+    font-size: 22px;
+    pointer-events: none;
+    z-index: 10;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-40px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ffe0e6 0%, transparent 30%),
+        radial-gradient(circle at 80% 80%, #ffe8c9 0%, transparent 30%),
+        linear-gradient(135deg, #fff8f5, #fff0f3);
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: appear 1.5s ease;
+}
+
+.rakhi {
+    font-size: 75px;
+    animation: pulse 2s infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+.small-title {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #a75b6b;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    line-height: 1;
+    color: #7b3044;
+    margin-bottom: 25px;
+}
+
+.name {
+    font-size: clamp(26px, 6vw, 40px);
+    color: #b45b6c;
+    margin-bottom: 30px;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #68434b;
+}
+
+.scroll {
+    margin-top: 50px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #9b6670;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+/* Sections */
+section {
+    padding: 90px 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #b66b78;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: clamp(32px, 6vw, 52px);
+    color: #783547;
+}
+
+/* Sister card */
+.card-area {
+    max-width: 750px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.85);
+    border-radius: 25px;
+    padding: 50px 35px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(100, 40, 50, 0.10);
+    border: 1px solid #f3d8dd;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 55px rgba(100, 40, 50, 0.16);
+}
+
+.card-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 35px;
+    color: #82394d;
+    margin-bottom: 18px;
+}
+
+.card p {
+    line-height: 1.9;
+    font-size: 18px;
+    color: #6d4b52;
+}
+
+/* Letter */
+.letter-section {
+    background: #fff0f3;
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+    background: #fffdfb;
+    padding: 55px 45px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(90, 40, 50, 0.10);
+    position: relative;
+}
+
+.letter::before {
+    content: "♥";
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 35px;
+    color: #e19aaa;
+}
+
+.letter p {
+    font-size: 19px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 35px;
+    font-size: 20px;
+    color: #82394d;
+}
+
+/* Surprise */
+.surprise {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.surprise p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    background: #8d3c50;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(120, 48, 68, 0.2);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #713044;
+}
+
+.hidden-message {
+    display: none;
+    margin-top: 35px;
+    padding: 30px;
+    background: #fff1d8;
+    border-radius: 20px;
+    animation: appear 0.8s ease;
+}
+
+.hidden-message.show {
+    display: block;
+}
+
+.hidden-message h3 {
+    font-size: 28px;
+    color: #82394d;
+    margin-bottom: 15px;
+}
+
+.hidden-message p {
+    margin: 0;
+}
+
+/* Final */
+.final {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 50% 30%, #ffe1e8, transparent 40%),
+        #fff8f5;
+}
+
+.final-content {
+    max-width: 800px;
+}
+
+.final-rakhi {
+    font-size: 80px;
+    margin-bottom: 25px;
+}
+
+.final h2 {
+    font-size: clamp(38px, 7vw, 65px);
+    color: #783547;
+    margin-bottom: 25px;
+}
+
+.final p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #68434b;
+}
+
+.hearts {
+    margin-top: 30px;
+    font-size: 30px;
+    letter-spacing: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #783547;
+    color: #ffeef1;
+    font-size: 14px;
+}
+
+/* General animation */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    section {
+        padding: 70px 18px;
+    }
+
+    .letter {
+        padding: 35px 25px;
+    }
+
+    .letter p {
+        font-size: 17px;
+    }
+
+    .hero-text {
+        font-size: 17px;
+    }
+
+    .rakhi {
+        font-size: 60px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Falling decorations -->
+<div class="flower" style="left:5%; animation-duration:8s;">🌸</div>
+<div class="flower" style="left:18%; animation-duration:11s; animation-delay:2s;">🌺</div>
+<div class="flower" style="left:32%; animation-duration:9s; animation-delay:4s;">✨</div>
+<div class="flower" style="left:48%; animation-duration:12s; animation-delay:1s;">🌸</div>
+<div class="flower" style="left:63%; animation-duration:10s; animation-delay:3s;">✨</div>
+<div class="flower" style="left:78%; animation-duration:8s; animation-delay:5s;">🌺</div>
+<div class="flower" style="left:92%; animation-duration:13s;">🌸</div>
+
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="rakhi">🪢</div>
+
+        <div class="small-title">
+            A little Rakshabandhan gift
+        </div>
+
+        <h1>For My Sister</h1>
+
+        <div class="name">
+            Kareena Ben
+        </div>
+
+        <p class="hero-text">
+            Some people become special without needing a reason.
+            They simply become a beautiful part of our lives,
+            and that is something worth celebrating.
+        </p>
+
+        <div class="scroll">
+            ↓ &nbsp; SCROLL DOWN &nbsp; ↓
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- SISTER -->
+<section>
+
+    <div class="section-title">
+        <span>A special place in the heart</span>
+        <h2>For You, Kareena Ben ❤️</h2>
+    </div>
+
+    <div class="card-area">
+
+        <div class="card">
+
+            <div class="card-icon">🌷</div>
+
+            <h3>Kareena Ben</h3>
+
+            <p>
+                On this Rakshabandhan, this little corner of the
+                internet is just for you — a small way of saying
+                that you are special and that your happiness always
+                matters.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LETTER -->
+<section class="letter-section">
+
+    <div class="section-title">
+        <span>A few words from the heart</span>
+        <h2>Dear Kareena Ben</h2>
+    </div>
+
+    <div class="letter">
+
+        <p>
+            Rakshabandhan is a beautiful reminder that some bonds
+            are not measured by how often we meet or how many words
+            we say. They are measured by the place someone quietly
+            holds in our heart.
+        </p>
+
+        <p>
+            Today, I just want to wish you a life full of happiness,
+            peace, success and beautiful moments. May you always
+            have reasons to smile, people who genuinely care about
+            you, and the courage to follow everything you dream of.
+        </p>
+
+        <p>
+            Life keeps changing and everyone gets busy with their
+            own journey, but some people remain special no matter
+            how much time passes.
+        </p>
+
+        <p>
+            So this Rakshabandhan, I don't have a long list of
+            promises. I just have one simple wish:
+            <strong>stay happy, stay smiling, and always be the
+            wonderful person you are. ❤️</strong>
+        </p>
+
+        <div class="signature">
+            With love,<br>
+            Your little brother ❤️
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SURPRISE -->
+<section>
+
+    <div class="section-title">
+        <span>One little surprise</span>
+        <h2>Open This 💌</h2>
+    </div>
+
+    <div class="surprise">
+
+        <p>
+            There is one more little message waiting for you...
+        </p>
+
+        <button onclick="openMessage()">
+            Open My Message ❤️
+        </button>
+
+        <div class="hidden-message" id="message">
+
+            <h3>Happy Rakshabandhan, Kareena Ben! 🌸</h3>
+
+            <p>
+                May every new chapter of your life bring you
+                something beautiful. Keep smiling, keep dreaming,
+                and never forget how special you are.
+                ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL -->
+<section class="final">
+
+    <div class="final-content">
+
+        <div class="final-rakhi">
+            🪢
+        </div>
+
+        <h2>Happy Rakshabandhan</h2>
+
+        <p>
+            Kareena Ben ❤️
+        </p>
+
+        <p>
+            May this little wish stay with you as a reminder
+            that you are loved, respected and always special.
+        </p>
+
+        <div class="hearts">
+            ❤️ 🌸 ❤️
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    Made with love for Kareena Ben ❤️
+</footer>
+
+
+<script>
+
+/* Open surprise message */
+function openMessage() {
+
+    const message = document.getElementById("message");
+
+    message.classList.toggle("show");
+
+}
+
+
+/* Floating heart when the screen is clicked */
+document.addEventListener("click", function(event) {
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.position = "fixed";
+    heart.style.left = event.clientX + "px";
+    heart.style.top = event.clientY + "px";
+    heart.style.pointerEvents = "none";
+    heart.style.fontSize = "20px";
+    heart.style.zIndex = "999";
+    heart.style.animation = "heartFloat 1.2s ease forwards";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 1200);
+
+});
+
+
+/* Heart animation */
+const style = document.createElement("style");
+
+style.innerHTML = `
+@keyframes heartFloat {
+
+    0% {
+        transform: translate(-50%, -50%) scale(0.5);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, -120px) scale(1.4);
+        opacity: 0;
+    }
+
+}
+`;
+
+document.head.appendChild(style);
+
+</script>
+
+</body>
+</html>
